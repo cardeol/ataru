@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "ataru2600-core",
+    "ataru2600-cli",
+]
+
+resolver = "2"
